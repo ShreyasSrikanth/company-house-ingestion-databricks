@@ -1,0 +1,42 @@
+{
+    "source" : {
+        "base_url"          :   "https://api.company-information.service.gov.uk",
+        "secret_scope"      :   "companyhouse-ingestion-dev",
+        "api_key"           :   "companyhouse-api-key",
+        "page_size"         :   100,
+        "timeout_seconds"   :   30,
+        "endpoints" : {
+            "company_overview"  :   "/company/{company_number}",
+            "filing_history"    :   "/company/{company_number}/filing-history",
+            "company_officers"  :   "/company/{company_number}/officers"
+        },
+        "companies" : [
+            { "company_number" : "00445790", "company_name" : "TESCO PLC" },
+            { "company_number" : "00102498", "company_name" : "BP P.L.C." },
+            { "company_number" : "00185647", "company_name" : "J SAINSBURY PLC" },
+            { "company_number" : "00041424", "company_name" : "UNILEVER PLC" },
+            { "company_number" : "00617987", "company_name" : "HSBC HOLDINGS PLC" },
+            { "company_number" : "00048839", "company_name" : "BARCLAYS PLC" },
+            { "company_number" : "01833679", "company_name" : "VODAFONE GROUP PLC" },
+            { "company_number" : "04256886", "company_name" : "MARKS AND SPENCER GROUP PLC" },
+            { "company_number" : "04190816", "company_name" : "BT GROUP PLC" },
+            { "company_number" : "07524813", "company_name" : "ROLLS-ROYCE HOLDINGS PLC" },
+            { "company_number" : "03888792", "company_name" : "GSK PLC" },
+            { "company_number" : "02723534", "company_name" : "ASTRAZENECA PLC" },
+            { "company_number" : "SC095000", "company_name" : "LLOYDS BANKING GROUP PLC" },
+            { "company_number" : "SC045551", "company_name" : "NATWEST GROUP PLC" },
+            { "company_number" : "04366849", "company_name" : "SHELL PLC" },
+            { "company_number" : "00023307", "company_name" : "DIAGEO PLC" },
+            { "company_number" : "03407696", "company_name" : "BRITISH AMERICAN TOBACCO P.L.C." },
+            { "company_number" : "04412362", "company_name" : "NEXT PLC" },
+            { "company_number" : "00502851", "company_name" : "GREGGS PLC" },
+            { "company_number" : "00719885", "company_name" : "RIO TINTO PLC" }
+        ]
+    },
+    "target" : {
+        "catalog"       :   "adhoctask",
+        "schema"        :   "companyhouse",
+        "volume"        :   "raw_data",
+        "table_prefix"  :   "bronze_"
+    }
+}
